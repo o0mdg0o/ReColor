@@ -14,15 +14,15 @@
 
 ## Screenshots
 
-![ReColor 3MF: original model on the left, recoloured to the AMS spools on the right](images/screenshot-main.png)
+![ReColor 3MF: original model on the left, recoloured to the AMS spools on the right](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@main/images/screenshot-main.png)
 
 Hover a row of the result to highlight, in both views, every area that goes to that spool or mix:
 
-![Hovering a mix highlights its areas in both views](images/screenshot-highlight.png)
+![Hovering a mix highlights its areas in both views](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@main/images/screenshot-highlight.png)
 
 Every export is reloaded and checked before the file is written:
 
-![Export checks](images/screenshot-export.png)
+![Export checks](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@main/images/screenshot-export.png)
 
 ## Download
 
