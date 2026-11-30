@@ -12,21 +12,23 @@
 
 ---
 
-## Preview
+## Screenshots
 
-> *Interface preview (mockup): the window layout is drawn from the app's code and the 3D views are real renders from the ReColor engine. Real screenshots coming soon.*
-
-![ReColor 3MF: original model on the left, recoloured to the AMS spools on the right](images/preview-main.png)
+![ReColor 3MF: original model on the left, recoloured to the AMS spools on the right](images/screenshot-main.png)
 
 Hover a row of the result to highlight, in both views, every area that goes to that spool or mix:
 
-![Hovering a mix highlights its areas in both views](images/preview-highlight.png)
+![Hovering a mix highlights its areas in both views](images/screenshot-highlight.png)
+
+Every export is reloaded and checked before the file is written:
+
+![Export checks](images/screenshot-export.png)
 
 ## Download
 
-**Latest version: 0.3.0 (beta)**
+**Latest version: 0.3.1 (beta)**
 
-**[⬇ Download ReColor 3MF v0.3.0 (beta) for Windows](download/ReColor3MF_v0.3.0.zip?raw=1)** — unzip it and run `ReColor3MF.exe`.
+**[⬇ Download ReColor 3MF v0.3.1 (beta) for Windows](download/ReColor3MF_v0.3.1.zip?raw=1)** — unzip it and run `ReColor3MF.exe`.
 
 - **Windows 10 / 11, 64-bit.**
 - Requires the **.NET Desktop Runtime 8** (or newer). If it is missing, Windows offers to download it the first time you start the app.
@@ -36,13 +38,13 @@ Hover a row of the result to highlight, in both views, every area that goes to t
 
 
 1. **Open 3MF…**, or drop the file onto the window (you can also use "Open with" on a .3mf).
-2. **My printers and their AMS spools**: create one printer per machine (**+**, **Rename…**, **✕**), set 1 or 2 nozzles, then its spools: one row per slot, in AMS order. Click the swatch to pick a colour or type the hex code. Presets are available, or import the printer's MQTT report. Each printer keeps its own spools.
+2. **My printers and their AMS spools**: create one printer per machine (**+**, **Rename…**, **×**), set 1 or 2 nozzles, then its spools: one row per slot, in AMS order. Click the swatch to pick a colour or type the hex code. Presets are available, or import the printer's MQTT report. Each printer keeps its own spools.
 3. **Settings** (instant recalculation):
    - *Colour matching rate*: 100% = exact colours only; lower, close model colours are grouped and a spool within the threshold is used as is (threshold ΔE = (100 − rate) / 2).
    - *Automatic colour mixing*, *max colour mixes*, *2 or 3 filaments per mix*, *ratio step*.
    - *Minimum gain*: a mix is only added if it brings the colour at least this ΔE closer than the best spool.
    - *Keep every spool*: each AMS slot becomes a filament of the project (1:1 mapping).
-4. **Result**: computed for the selected printer. With several printers, a *Comparison* line gives the average ΔE reached with each printer's spools (★ = closest); pick another printer in the list to see its result. Each original colour is listed with the spool or mix chosen, its ΔE and its share of the surface. Hover a row to highlight those areas in both views.
+4. **Result**: computed for the selected printer. With several printers, a *Comparison* line gives the average ΔE reached with each printer's spools (the closest is marked “best”); pick another printer in the list to see its result. Each original colour is listed with the spool or mix chosen, its ΔE and its share of the surface. Hover a row to highlight those areas in both views.
 5. **Export recoloured 3MF…**: the suggested file name contains the printer name (e.g. `hummingbird_H2S.3mf`). The original is never modified.
 
 Mouse in the preview: left drag = orbit, right drag = pan, wheel = zoom, double-click = reset view.
