@@ -77,7 +77,7 @@ The Linux version has the same features as macOS. Download it from the [latest r
   `./install-menu.sh` adds it to your applications menu.
 - ⚠️ **Experimental:** tested on a virtual desktop, not yet on many real Linux machines. Please report any problem in [Issues](../../issues).
 
-![ReColor 3MF on Linux](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@COMMIT12/images/screenshot-linux.png)
+![ReColor 3MF on Linux](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@4dae8c464c3e/images/screenshot-linux.png)
 
 ## How to use
 
