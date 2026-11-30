@@ -14,19 +14,19 @@
 
 ## Screenshots
 
-![ReColor 3MF: original model on the left, recoloured to the AMS spools on the right](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@3174d9275c12/images/screenshot-main.png)
+![ReColor 3MF: original model on the left, recoloured to the AMS spools on the right](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@34da70f2f0ef/images/screenshot-main.png)
 
 Hover a row of the result to highlight, in both views, every area that goes to that spool or mix:
 
-![Hovering a mix highlights its areas in both views](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@3174d9275c12/images/screenshot-highlight.png)
+![Hovering a mix highlights its areas in both views](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@34da70f2f0ef/images/screenshot-highlight.png)
 
 Every export is reloaded and checked before the file is written:
 
-![Export checks](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@3174d9275c12/images/screenshot-export.png)
+![Export checks](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@34da70f2f0ef/images/screenshot-export.png)
 
 At first start, the disclaimer must be read and accepted:
 
-![Disclaimer shown at first start](images/screenshot-disclaimer.png)
+![Disclaimer shown at first start](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@34da70f2f0ef/images/screenshot-disclaimer.png)
 
 ## Download
 
