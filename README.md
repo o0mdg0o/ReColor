@@ -4,6 +4,8 @@
 
 **Your model's colours, your spools.** ReColor 3MF remaps a Bambu Studio project (.3mf) to the filaments actually loaded in your AMS: it groups near-identical colours, adds Bambu colour mixes (Color Mixing) automatically for the missing shades, and shows the original and the recoloured model side by side, live.
 
+For **Windows**, and **macOS** and **Linux** (experimental).
+
 > ⚠️ **Beta.** The engine is tested, but the app is new: check every exported project in Bambu Studio before printing. Feedback and bug reports are welcome in [Issues](../../issues).
 
 > 🛑 **USE AT YOUR OWN RISK.** ReColor 3MF rewrites the colours, filaments and colour mixes of your Bambu Studio projects. The exported projects have **not** been tested or validated by Bambu Lab. Wrong colours, AMS mapping, flushing volumes or filament settings can cause failed prints, wasted filament or damage to your printer. **You alone are responsible** for checking every exported project in Bambu Studio before printing. The author accepts **no liability** for any damage or loss. See the full [Disclaimer](#disclaimer).
@@ -30,13 +32,52 @@ At first start, the disclaimer must be read and accepted:
 
 ## Download
 
-**Latest version: 0.3.3 (beta)**
+**Latest version: 0.4.0 (beta)** — [release notes](../../releases/tag/v0.4.0)
 
-**[⬇ Download ReColor 3MF v0.3.3 (beta) for Windows](download/ReColor3MF_v0.3.3.zip?raw=1)** — unzip it and run `ReColor3MF.exe`.
+**[⬇ Download ReColor 3MF v0.4.0 (beta) for Windows](download/ReColor3MF_v0.4.0.zip?raw=1)** — unzip it and run `ReColor3MF.exe`.
+
+All versions are in [Releases](../../releases). The Windows version is also in the [`download/`](download/) folder.
 
 - **Windows 10 / 11, 64-bit.**
 - Requires the **.NET Desktop Runtime 8** (or newer). If it is missing, Windows offers to download it the first time you start the app.
 - **SmartScreen warning:** the exe is not code-signed yet, so Windows may show *"Windows protected your PC"*. Click **More info → Run anyway**. To avoid it entirely, right-click the downloaded zip → **Properties → Unblock** before unzipping.
+
+### 🍎 macOS (experimental)
+
+The macOS version has the same features as Windows. Download it from the [latest release](../../releases/tag/v0.4.0):
+
+| File | For |
+|---|---|
+| [`ReColor3MF_v0.4.0_macOS_AppleSilicon.zip`](https://github.com/o0mdg0o/ReColor/releases/download/v0.4.0/ReColor3MF_v0.4.0_macOS_AppleSilicon.zip) | Mac with Apple chip (M1, M2, M3, M4…) |
+| [`ReColor3MF_v0.4.0_macOS_Intel.zip`](https://github.com/o0mdg0o/ReColor/releases/download/v0.4.0/ReColor3MF_v0.4.0_macOS_Intel.zip) | Mac with Intel processor |
+
+- **macOS 12 Monterey or newer.** Nothing else to install: .NET is included.
+- Unzip, drag `ReColor3MF.app` into **Applications**.
+- The app is not signed by Apple yet, so run this once in Terminal:
+  ```
+  xattr -dr com.apple.quarantine /Applications/ReColor3MF.app
+  ```
+  (or double-click the app, then System Settings → Privacy & Security → **Open Anyway**).
+- ⚠️ **Experimental:** it has not been tested on many Macs yet. Please report any problem in [Issues](../../issues).
+
+### 🐧 Linux (experimental)
+
+The Linux version has the same features as macOS. Download it from the [latest release](../../releases/tag/v0.4.0):
+
+| File | For |
+|---|---|
+| [`ReColor3MF_v0.4.0_Linux_x64.tar.gz`](https://github.com/o0mdg0o/ReColor/releases/download/v0.4.0/ReColor3MF_v0.4.0_Linux_x64.tar.gz) | Linux 64-bit (x86_64) desktop |
+
+- Nothing else to install: .NET is included. Needs a desktop session (X11, or Wayland with XWayland).
+- Unpack the archive, then:
+  ```
+  chmod +x ReColor3MF
+  ./ReColor3MF
+  ```
+  `./install-menu.sh` adds it to your applications menu.
+- ⚠️ **Experimental:** tested on a virtual desktop, not yet on many real Linux machines. Please report any problem in [Issues](../../issues).
+
+![ReColor 3MF on Linux](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@COMMIT12/images/screenshot-linux.png)
 
 ## How to use
 
@@ -67,7 +108,7 @@ The export is written to a temporary file, **fully reloaded**, then checked. The
 - every painted area is on its new colour, with the same subdivisions;
 - every other file of the 3MF is copied unchanged.
 
-Numbers are always written the Bambu way (0.35, never 0,35), whatever the Windows language.
+Numbers are always written the Bambu way (0.35, never 0,35), whatever the language of the computer.
 
 ## Good to know
 
@@ -111,11 +152,11 @@ Nothing in these terms excludes or limits any liability that cannot be excluded 
 
 ## License
 
-The application (`ReColor3MF.exe`) is freeware: free to use and share unmodified. Its source code is not public. See [LICENSE.md](LICENSE.md).
+The application (Windows, macOS and Linux versions) is freeware: free to use and share unmodified. Its source code is not public. See [LICENSE.md](LICENSE.md).
 
 ## Credits
 
-The colour mixing preview uses [filament-mixer](https://github.com/justinh-rahb/filament-mixer) (MIT, © 2026 Justin Hayes), the model Bambu Studio vendors.
+The colour mixing preview uses [filament-mixer](https://github.com/justinh-rahb/filament-mixer) (MIT, © 2026 Justin Hayes), the model Bambu Studio vendors. The macOS and Linux versions use [Avalonia](https://avaloniaui.net/) (MIT) and include the official Microsoft [.NET](https://dotnet.microsoft.com/) runtime (MIT).
 
 ---
 

@@ -2,12 +2,12 @@
 
 Copyright © 2026 mdg.
 
-## The application (ReColor3MF.exe)
+## The application (ReColor3MF.exe, ReColor3MF.app, ReColor3MF for Linux)
 
 ReColor 3MF is **freeware**:
 
 - You may use it free of charge, for personal or professional use.
-- You may share the original, unmodified download (zip or exe) with others, free of charge.
+- You may share the original, unmodified download (zip, tar.gz, exe or app) with others, free of charge.
 - You may not sell it, or distribute modified copies of the executable.
 - The source code of the application is not public.
 
@@ -24,6 +24,14 @@ The colour mixing model embeds coefficients from **filament-mixer** (https://git
 > The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 >
 > THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+The macOS and Linux versions also include, unmodified, these open-source components, each under its own license:
+
+- the **Microsoft .NET runtime** (macOS: in `ReColor3MF.app/Contents/Resources/dotnet`, with its `LICENSE.txt` and `ThirdPartyNotices.txt`; Linux: inside the executable) — MIT License, © .NET Foundation and Contributors;
+- **Avalonia** (https://github.com/AvaloniaUI/Avalonia) — MIT License, © The Avalonia Project;
+- **SkiaSharp** and **HarfBuzzSharp** (https://github.com/mono/SkiaSharp) — MIT License, © Microsoft Corporation, with the native Skia (BSD-3-Clause) and HarfBuzz (Old MIT) libraries;
+- the **Inter** font (https://github.com/rsms/inter) — SIL Open Font License 1.1, © The Inter Project Authors;
+- **Tmds.DBus.Protocol** (Linux) — MIT License, © Tom Deseyn.
 
 ## Use of artificial intelligence
 
