@@ -26,9 +26,9 @@ Every export is reloaded and checked before the file is written:
 
 ## Download
 
-**Latest version: 0.3.1 (beta)**
+**Latest version: 0.3.2 (beta)**
 
-**[⬇ Download ReColor 3MF v0.3.1 (beta) for Windows](download/ReColor3MF_v0.3.1.zip?raw=1)** — unzip it and run `ReColor3MF.exe`.
+**[⬇ Download ReColor 3MF v0.3.2 (beta) for Windows](download/ReColor3MF_v0.3.2.zip?raw=1)** — unzip it and run `ReColor3MF.exe`.
 
 - **Windows 10 / 11, 64-bit.**
 - Requires the **.NET Desktop Runtime 8** (or newer). If it is missing, Windows offers to download it the first time you start the app.
@@ -38,7 +38,7 @@ Every export is reloaded and checked before the file is written:
 
 
 1. **Open 3MF…**, or drop the file onto the window (you can also use "Open with" on a .3mf).
-2. **My printers and their AMS spools**: create one printer per machine (**+**, **Rename…**, **×**), set 1 or 2 nozzles, then its spools: one row per slot, in AMS order. Click the swatch to pick a colour or type the hex code. Presets are available, or import the printer's MQTT report. Each printer keeps its own spools.
+2. **My printers and their AMS spools**: create one printer per machine (**+**, **Rename…**, **×**), set its number of nozzles (1 to 16, e.g. up to 9 on an H3C tool changer), then its spools: one row per slot, in AMS order. Click the swatch to pick a colour or type the hex code. Presets are available, or import the printer's MQTT report. Each printer keeps its own spools.
 3. **Settings** (instant recalculation):
    - *Colour matching rate*: 100% = exact colours only; lower, close model colours are grouped and a spool within the threshold is used as is (threshold ΔE = (100 − rate) / 2).
    - *Automatic colour mixing*, *max colour mixes*, *2 or 3 filaments per mix*, *ratio step*.
@@ -65,7 +65,7 @@ Numbers are always written the Bambu way (0.35, never 0,35), whatever the Window
 
 ## Good to know
 
-- **Colour mixes** need Bambu Studio 2.5.3 or newer. On a printer set to "1 nozzle", each mix alternates filaments layer by layer: many filament changes and a lot of purge.
+- **Colour mixes** need Bambu Studio 2.5.3 or newer. Each mix alternates its filaments layer by layer: with fewer nozzles than spools used in the mixes (always the case on a single-nozzle printer), that means many filament changes and a lot of purge. The app warns you, based on the printer's nozzle count.
 - The mix preview uses the same model as Bambu Studio (filament-mixer). It matches Bambu's colours exactly for most mixes; cyan + magenta mixes look duller in Bambu.
 - **Flushing volumes** are taken from the closest colour pairs of the original project: click "Auto" in Bambu Studio to recalculate them.
 - Filament profiles (material, settings) are copied from the original project. Project thumbnails are not updated.
