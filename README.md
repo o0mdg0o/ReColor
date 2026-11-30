@@ -24,11 +24,15 @@ Every export is reloaded and checked before the file is written:
 
 ![Export checks](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@3174d9275c12/images/screenshot-export.png)
 
+At first start, the disclaimer must be read and accepted:
+
+![Disclaimer shown at first start](images/screenshot-disclaimer.png)
+
 ## Download
 
-**Latest version: 0.3.2 (beta)**
+**Latest version: 0.3.3 (beta)**
 
-**[⬇ Download ReColor 3MF v0.3.2 (beta) for Windows](download/ReColor3MF_v0.3.2.zip?raw=1)** — unzip it and run `ReColor3MF.exe`.
+**[⬇ Download ReColor 3MF v0.3.3 (beta) for Windows](download/ReColor3MF_v0.3.3.zip?raw=1)** — unzip it and run `ReColor3MF.exe`.
 
 - **Windows 10 / 11, 64-bit.**
 - Requires the **.NET Desktop Runtime 8** (or newer). If it is missing, Windows offers to download it the first time you start the app.
@@ -36,6 +40,8 @@ Every export is reloaded and checked before the file is written:
 
 ## How to use
 
+
+At first start, read the disclaimer and accept it (it can be read again later from the status bar).
 
 1. **Open 3MF…**, or drop the file onto the window (you can also use "Open with" on a .3mf).
 2. **My printers and their AMS spools**: create one printer per machine (**+**, **Rename…**, **×**), set its number of nozzles (1 to 16, e.g. up to 9 on an H3C tool changer), then its spools: one row per slot, in AMS order. Click the swatch to pick a colour or type the hex code. Presets are available, or import the printer's MQTT report. Each printer keeps its own spools.
@@ -56,7 +62,7 @@ The export is written to a temporary file, **fully reloaded**, then checked. The
 - the file reloads as a Bambu Studio project;
 - every per-filament setting has the right size;
 - every spool and mix is correctly defined (physical components, ratios summing to 1);
-- every object / part keeps the right default filament;
+- every object / part keeps the right filaments (default, walls, infill, supports), also in height-range modifiers;
 - geometry identical to the original, triangle by triangle;
 - every painted area is on its new colour, with the same subdivisions;
 - every other file of the 3MF is copied unchanged.
@@ -71,6 +77,7 @@ Numbers are always written the Bambu way (0.35, never 0,35), whatever the Window
 - Filament profiles (material, settings) are copied from the original project. Project thumbnails are not updated.
 - The printer stored in the project is not changed: switch it in Bambu Studio if you target another machine.
 - If the 3MF contains sliced G-code, it is removed: slice again.
+- A custom filament order set on a plate uses the old filament numbers: it is reset (Bambu Studio's automatic order) and the export tells you so.
 
 ## ☕ Support the project
 
@@ -80,11 +87,27 @@ ReColor 3MF is free and will stay free. If you find it useful, you can support i
 
 ## Disclaimer
 
-1. **Use at your own risk.** ReColor 3MF is provided free of charge, "AS IS", **without warranty of any kind**, express or implied. It is a **beta** version and may contain errors.
-2. **Check before printing.** The exported project is checked automatically, but you alone are responsible for checking it in Bambu Studio before printing (colours, AMS mapping, flushing volumes, filament profiles), and for supervising your prints.
-3. **No liability.** To the maximum extent permitted by applicable law, the author (mdg) shall not be liable for any damage of any kind, including damage to printers or equipment, loss of material, prints, data or time, arising from the use of the software.
-4. **Made with AI assistance.** Parts of the app (code and documentation) were created with the help of an AI (Claude, by Anthropic), under the author's direction. AI-created content may contain errors that were not detected.
-5. **Not affiliated.** ReColor 3MF is an independent project, not affiliated with, endorsed or supported by Bambu Lab. All brand names belong to their owners.
+**By downloading, installing or using ReColor 3MF, you accept the following terms. If you do not accept them, do not use the software.**
+
+1. **Use at your own risk.** ReColor 3MF is provided free of charge, "AS IS", **without warranty of any kind**, express or implied, including but not limited to warranties of accuracy, reliability, merchantability, fitness for a particular purpose and non-infringement. It is a **beta** version and may contain errors.
+
+2. **Untested projects.** The recoloured projects are computed automatically (colour matching, grouping of colours, colour mixes). They have **not** been tested or validated by the author, by Bambu Lab or by the filament manufacturers. Colours on screen are only an approximation of the printed filament, the colour of a mix is a prediction, the flushing volumes are estimated and the filament settings are copied from the original project. The checks made before each export confirm that the file is consistent; they cannot guarantee that the print will succeed or look as expected. **AI-created content** (part of the code and documentation) may contain undetected errors.
+
+3. **Your responsibility.** You alone are responsible for:
+   - opening every exported project in Bambu Studio and checking it before printing (colours, AMS mapping, filament types and settings, colour mixes, flushing volumes);
+   - slicing it and checking the preview before printing;
+   - following the recommendations of the filament and printer manufacturers;
+   - supervising your prints and never leaving a 3D printer unattended without appropriate safety precautions.
+
+4. **No liability.** To the maximum extent permitted by applicable law, **the author (mdg) and the publisher shall not be liable for any direct, indirect, incidental, special or consequential damage of any kind**, including but not limited to damage to printers, nozzles, hotends, build plates, equipment or property, fire, loss of material, prints, data, time or profit, arising from the use of, the inability to use, or the results of the software or of the projects it exports, even if advised of the possibility of such damage. This applies whatever the legal basis of the claim.
+
+5. **Your files.** ReColor 3MF never modifies the original project, the configuration of Bambu Studio or your printers: it writes a new file at the location you choose. Keep your original projects; the author is not responsible for any loss of files.
+
+6. **Not affiliated.** ReColor 3MF is an independent project. It is not affiliated with, endorsed, approved or supported by Bambu Lab or by any filament manufacturer. All brand names and trademarks belong to their respective owners.
+
+7. **Mandatory acceptance.** The application shows these terms at first start and cannot be used until you accept them.
+
+Nothing in these terms excludes or limits any liability that cannot be excluded or limited under the law applicable to you.
 
 ## License
 
