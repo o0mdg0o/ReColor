@@ -32,9 +32,9 @@ At first start, the disclaimer must be read and accepted:
 
 ## Download
 
-**Latest version: 0.4.0 (beta)** — [release notes](../../releases/tag/v0.4.0)
+**Latest version: 0.5.0 (beta)** — [release notes](../../releases/tag/v0.5.0)
 
-**[⬇ Download ReColor 3MF v0.4.0 (beta) for Windows](download/ReColor3MF_v0.4.0.zip?raw=1)** — unzip it and run `ReColor3MF.exe`.
+**[⬇ Download ReColor 3MF v0.5.0 (beta) for Windows](download/ReColor3MF_v0.5.0.zip?raw=1)** — unzip it and run `ReColor3MF.exe`.
 
 All versions are in [Releases](../../releases). The current Windows, macOS and Linux versions are also in the [`download/`](download/) folder.
 
@@ -48,8 +48,8 @@ The macOS version has the same features as Windows. Download it from the [`downl
 
 | File | For |
 |---|---|
-| [`ReColor3MF_v0.4.0_macOS_AppleSilicon.zip`](download/ReColor3MF_v0.4.0_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
-| [`ReColor3MF_v0.4.0_macOS_Intel.zip`](download/ReColor3MF_v0.4.0_macOS_Intel.zip?raw=1) | Mac with Intel processor |
+| [`ReColor3MF_v0.5.0_macOS_AppleSilicon.zip`](download/ReColor3MF_v0.5.0_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
+| [`ReColor3MF_v0.5.0_macOS_Intel.zip`](download/ReColor3MF_v0.5.0_macOS_Intel.zip?raw=1) | Mac with Intel processor |
 
 - **macOS 12 Monterey or newer.** Nothing else to install: .NET is included.
 - Unzip, drag `ReColor3MF.app` into **Applications**.
@@ -66,7 +66,7 @@ The Linux version has the same features as macOS. Download it from the [`downloa
 
 | File | For |
 |---|---|
-| [`ReColor3MF_v0.4.0_Linux_x64.tar.gz`](download/ReColor3MF_v0.4.0_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
+| [`ReColor3MF_v0.5.0_Linux_x64.tar.gz`](download/ReColor3MF_v0.5.0_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
 
 - Nothing else to install: .NET is included. Needs a desktop session (X11, or Wayland with XWayland).
 - Unpack the archive, then:
@@ -86,6 +86,7 @@ At first start, read the disclaimer and accept it (it can be read again later fr
 
 1. **Open 3MF…**, or drop the file onto the window (you can also use "Open with" on a .3mf).
 2. **My printers and their AMS spools**: create one printer per machine (**+**, **Rename…**, **×**), set its number of nozzles (1 to 16, e.g. up to 9 on an H3C tool changer), then its spools: one row per slot, in AMS order. Click the swatch to pick a colour or type the hex code. Presets are available, or import the printer's MQTT report. Each printer keeps its own spools.
+   - **Detect printers (Bambu Studio)…** finds your printers in Bambu Studio (model, nozzle count) and reads the spools loaded in their AMS over the local network. **Refresh spools** reads them again for the selected printer. Your printers must have been connected once in Bambu Studio (Device tab) and be on the same network as this computer. It is read only: the app only asks the printer for its status. If a printer is not found, type its IP address (printer screen: Settings → Network / WLAN); otherwise the colours of the last AMS sync in Bambu Studio are offered, marked as possibly outdated. Windows may ask to allow ReColor 3MF on private networks: allow it, it is needed to find the printers.
 3. **Settings** (instant recalculation):
    - *Colour matching rate*: 100% = exact colours only; lower, close model colours are grouped and a spool within the threshold is used as is (threshold ΔE = (100 − rate) / 2).
    - *Automatic colour mixing*, *max colour mixes*, *2 or 3 filaments per mix*, *ratio step*.
@@ -142,11 +143,13 @@ ReColor 3MF is free and will stay free. If you find it useful, you can support i
 
 4. **No liability.** To the maximum extent permitted by applicable law, **the author (mdg) and the publisher shall not be liable for any direct, indirect, incidental, special or consequential damage of any kind**, including but not limited to damage to printers, nozzles, hotends, build plates, equipment or property, fire, loss of material, prints, data, time or profit, arising from the use of, the inability to use, or the results of the software or of the projects it exports, even if advised of the possibility of such damage. This applies whatever the legal basis of the claim.
 
-5. **Your files.** ReColor 3MF never modifies the original project, the configuration of Bambu Studio or your printers: it writes a new file at the location you choose. Keep your original projects; the author is not responsible for any loss of files.
+5. **Your printers and your network.** When you use *Detect printers* or *Refresh spools*, ReColor 3MF reads the settings file of Bambu Studio (serial numbers and LAN access codes of your printers) and connects to your printers on your local network only to read the spools loaded in their AMS. It sends them no print or control command; the access codes are not stored by ReColor 3MF nor sent anywhere else.
 
-6. **Not affiliated.** ReColor 3MF is an independent project. It is not affiliated with, endorsed, approved or supported by Bambu Lab or by any filament manufacturer. All brand names and trademarks belong to their respective owners.
+6. **Your files.** ReColor 3MF never modifies the original project, the configuration of Bambu Studio or your printers: it writes a new file at the location you choose. Keep your original projects; the author is not responsible for any loss of files.
 
-7. **Mandatory acceptance.** The application shows these terms at first start and cannot be used until you accept them.
+7. **Not affiliated.** ReColor 3MF is an independent project. It is not affiliated with, endorsed, approved or supported by Bambu Lab or by any filament manufacturer. All brand names and trademarks belong to their respective owners.
+
+8. **Mandatory acceptance.** The application shows these terms at first start (and again when they change) and cannot be used until you accept them.
 
 Nothing in these terms excludes or limits any liability that cannot be excluded or limited under the law applicable to you.
 
