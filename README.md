@@ -18,7 +18,7 @@ For **Windows**, and **macOS** and **Linux** (experimental).
 
 Any coloured model can be opened: here a textured GLB, converted into a painted Bambu Studio project and recoloured to the AMS spools:
 
-![A textured GLB converted into a painted Bambu Studio project](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@COMMIT12/images/screenshot-convert.png)
+![A textured GLB converted into a painted Bambu Studio project](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@6ca9b759dd26/images/screenshot-convert.png)
 
 ![ReColor: original model on the left, recoloured to the AMS spools on the right](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@34da70f2f0ef/images/screenshot-main.png)
 
