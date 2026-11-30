@@ -3,8 +3,11 @@
 | File | Version | SHA-256 |
 |---|---|---|
 | [ReColor3MF_v0.4.0.zip](ReColor3MF_v0.4.0.zip?raw=1) | 0.4.0 (beta), Windows | `e4f33db5822994d4fea72a0d89ec5b3faa15be320920d1a8406444d5ba385017` |
+| [ReColor3MF_v0.4.0_macOS_AppleSilicon.zip](ReColor3MF_v0.4.0_macOS_AppleSilicon.zip?raw=1) | 0.4.0 (beta), macOS Apple Silicon (experimental) | `66dd273fccdb6ef6b35f643b42b0897512a2dd7078e1b5f0acac5eea156bb7a7` |
+| [ReColor3MF_v0.4.0_macOS_Intel.zip](ReColor3MF_v0.4.0_macOS_Intel.zip?raw=1) | 0.4.0 (beta), macOS Intel (experimental) | `444371ac4f252cff54c681797d8273302182d194ae3e78e7eef18452258debef` |
+| [ReColor3MF_v0.4.0_Linux_x64.tar.gz](ReColor3MF_v0.4.0_Linux_x64.tar.gz?raw=1) | 0.4.0 (beta), Linux x64 (experimental) | `24962853e5c042ad0f8adc9974da6a2a090f8611eda0631c4f3e59c1bf2f1db5` |
 
-Unzip and run `ReColor3MF.exe` (Windows 10/11 64-bit, .NET Desktop Runtime 8). The macOS and Linux versions (experimental) are in [Releases](../../../releases). See the main [README](../README.md).
+Unzip and run `ReColor3MF.exe` (Windows 10/11 64-bit, .NET Desktop Runtime 8). macOS: unzip and drag `ReColor3MF.app` into Applications (macOS 12+). Linux: unpack, `chmod +x ReColor3MF`, `./ReColor3MF`. See the main [README](../README.md).
 
 ## Changes
 

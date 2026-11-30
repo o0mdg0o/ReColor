@@ -36,7 +36,7 @@ At first start, the disclaimer must be read and accepted:
 
 **[⬇ Download ReColor 3MF v0.4.0 (beta) for Windows](download/ReColor3MF_v0.4.0.zip?raw=1)** — unzip it and run `ReColor3MF.exe`.
 
-All versions are in [Releases](../../releases). The Windows version is also in the [`download/`](download/) folder.
+All versions are in [Releases](../../releases). The current Windows, macOS and Linux versions are also in the [`download/`](download/) folder.
 
 - **Windows 10 / 11, 64-bit.**
 - Requires the **.NET Desktop Runtime 8** (or newer). If it is missing, Windows offers to download it the first time you start the app.
@@ -44,12 +44,12 @@ All versions are in [Releases](../../releases). The Windows version is also in t
 
 ### 🍎 macOS (experimental)
 
-The macOS version has the same features as Windows. Download it from the [latest release](../../releases/tag/v0.4.0):
+The macOS version has the same features as Windows. Download it from the [`download/`](download/) folder:
 
 | File | For |
 |---|---|
-| [`ReColor3MF_v0.4.0_macOS_AppleSilicon.zip`](https://github.com/o0mdg0o/ReColor/releases/download/v0.4.0/ReColor3MF_v0.4.0_macOS_AppleSilicon.zip) | Mac with Apple chip (M1, M2, M3, M4…) |
-| [`ReColor3MF_v0.4.0_macOS_Intel.zip`](https://github.com/o0mdg0o/ReColor/releases/download/v0.4.0/ReColor3MF_v0.4.0_macOS_Intel.zip) | Mac with Intel processor |
+| [`ReColor3MF_v0.4.0_macOS_AppleSilicon.zip`](download/ReColor3MF_v0.4.0_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
+| [`ReColor3MF_v0.4.0_macOS_Intel.zip`](download/ReColor3MF_v0.4.0_macOS_Intel.zip?raw=1) | Mac with Intel processor |
 
 - **macOS 12 Monterey or newer.** Nothing else to install: .NET is included.
 - Unzip, drag `ReColor3MF.app` into **Applications**.
@@ -62,11 +62,11 @@ The macOS version has the same features as Windows. Download it from the [latest
 
 ### 🐧 Linux (experimental)
 
-The Linux version has the same features as macOS. Download it from the [latest release](../../releases/tag/v0.4.0):
+The Linux version has the same features as macOS. Download it from the [`download/`](download/) folder:
 
 | File | For |
 |---|---|
-| [`ReColor3MF_v0.4.0_Linux_x64.tar.gz`](https://github.com/o0mdg0o/ReColor/releases/download/v0.4.0/ReColor3MF_v0.4.0_Linux_x64.tar.gz) | Linux 64-bit (x86_64) desktop |
+| [`ReColor3MF_v0.4.0_Linux_x64.tar.gz`](download/ReColor3MF_v0.4.0_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
 
 - Nothing else to install: .NET is included. Needs a desktop session (X11, or Wayland with XWayland).
 - Unpack the archive, then:
