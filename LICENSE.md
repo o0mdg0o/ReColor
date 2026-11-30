@@ -1,10 +1,10 @@
-# ReColor 3MF — License
+# ReColor — License
 
 Copyright © 2026 mdg.
 
-## The application (ReColor3MF.exe, ReColor3MF.app, ReColor3MF for Linux)
+## The application (ReColor.exe, ReColor.app, ReColor for Linux)
 
-ReColor 3MF is **freeware**:
+ReColor is **freeware**:
 
 - You may use it free of charge, for personal or professional use.
 - You may share the original, unmodified download (zip, tar.gz, exe or app) with others, free of charge.
@@ -27,18 +27,20 @@ The colour mixing model embeds coefficients from **filament-mixer** (https://git
 
 The macOS and Linux versions also include, unmodified, these open-source components, each under its own license:
 
-- the **Microsoft .NET runtime** (macOS: in `ReColor3MF.app/Contents/Resources/dotnet`, with its `LICENSE.txt` and `ThirdPartyNotices.txt`; Linux: inside the executable) — MIT License, © .NET Foundation and Contributors;
+- the **Microsoft .NET runtime** (macOS: in `ReColor.app/Contents/Resources/dotnet`, with its `LICENSE.txt` and `ThirdPartyNotices.txt`; Linux: inside the executable) — MIT License, © .NET Foundation and Contributors;
 - **Avalonia** (https://github.com/AvaloniaUI/Avalonia) — MIT License, © The Avalonia Project;
 - **SkiaSharp** and **HarfBuzzSharp** (https://github.com/mono/SkiaSharp) — MIT License, © Microsoft Corporation, with the native Skia (BSD-3-Clause) and HarfBuzz (Old MIT) libraries;
 - the **Inter** font (https://github.com/rsms/inter) — SIL Open Font License 1.1, © The Inter Project Authors;
 - **Tmds.DBus.Protocol** (Linux) — MIT License, © Tom Deseyn.
 
+All versions also include **StbImageSharp** (https://github.com/StbSharp/StbImageSharp, port of stb_image by Sean Barrett), used under the MIT License (public domain alternative), © Roman Shapiro. The mesh simplification is a port of **Fast-Quadric-Mesh-Simplification** (https://github.com/sp4cerat/Fast-Quadric-Mesh-Simplification), MIT License, Copyright (c) 2014-2021 Sven Forstmann.
+
 ## Use of artificial intelligence
 
-Parts of ReColor 3MF, including source code and documentation, were created with the help of an artificial intelligence (Claude, by Anthropic), under the direction of the author, who reviewed and tested the result. Content created with AI may contain errors that were not detected: always check the exported project before printing.
+Parts of ReColor, including source code and documentation, were created with the help of an artificial intelligence (Claude, by Anthropic), under the direction of the author, who reviewed and tested the result. Content created with AI may contain errors that were not detected: always check the exported project before printing.
 
 ## No warranty
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING DAMAGE TO PRINTERS, PRINTS OR PROJECT FILES, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
 
-ReColor 3MF is not affiliated with, endorsed or supported by Bambu Lab. All brand names belong to their owners.
+ReColor is not affiliated with, endorsed or supported by Bambu Lab. All brand names belong to their owners.
