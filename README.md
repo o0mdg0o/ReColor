@@ -12,6 +12,16 @@
 
 ---
 
+## Preview
+
+> *Interface preview (mockup): the window layout is drawn from the app's code and the 3D views are real renders from the ReColor engine. Real screenshots coming soon.*
+
+![ReColor 3MF: original model on the left, recoloured to the AMS spools on the right](images/preview-main.png)
+
+Hover a row of the result to highlight, in both views, every area that goes to that spool or mix:
+
+![Hovering a mix highlights its areas in both views](images/preview-highlight.png)
+
 ## Download
 
 **Latest version: 0.3.0 (beta)**
