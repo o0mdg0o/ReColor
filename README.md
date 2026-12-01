@@ -20,7 +20,7 @@ Any coloured model can be opened: here a textured GLB, converted into a painted 
 
 ![A textured GLB converted into a painted Bambu Studio project](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@93c647717659/images/screenshot-convert.png)
 
-![ReColor: original model on the left, recoloured to the AMS spools on the right](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@93c647717659/images/screenshot-main.png)
+![ReColor: original model on the left, recoloured to the AMS spools on the right](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@93c647717659/images/screenshot-main.png?v=0.8.1)
 
 Hover a row of the result to highlight, in both views, every area that goes to that spool or mix:
 
