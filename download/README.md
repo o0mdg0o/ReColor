@@ -2,15 +2,16 @@
 
 | File | Version | SHA-256 |
 |---|---|---|
-| [ReColor_v0.8.3.zip](ReColor_v0.8.3.zip?raw=1) | 0.8.3 (beta), Windows — [VirusTotal: 0/65](https://www.virustotal.com/gui/file/7af62644352756f7a9a413d0ea1c120d9bc6adaac755fc359cbf3ab5238200ba/detection) | `7af62644352756f7a9a413d0ea1c120d9bc6adaac755fc359cbf3ab5238200ba` |
-| [ReColor_v0.8.3_macOS_AppleSilicon.zip](ReColor_v0.8.3_macOS_AppleSilicon.zip?raw=1) | 0.8.3 (beta), macOS Apple Silicon (experimental) | `000059cd89d96729440691fd827fca489c88b30eb9c917f2f8baf2a63d226074` |
-| [ReColor_v0.8.3_macOS_Intel.zip](ReColor_v0.8.3_macOS_Intel.zip?raw=1) | 0.8.3 (beta), macOS Intel (experimental) | `503bd1773fa8f0248fc60de382a1c115e3151dfe208a76f792c06655f51a521f` |
-| [ReColor_v0.8.3_Linux_x64.tar.gz](ReColor_v0.8.3_Linux_x64.tar.gz?raw=1) | 0.8.3 (beta), Linux x64 (experimental) | `b881567f3d6214e5e493822ffeefe3f7a5cc3d49fa64c9487889ad325820f641` |
+| [ReColor_v0.9.0.zip](ReColor_v0.9.0.zip?raw=1) | 0.9.0 (beta), Windows — VirusTotal: pending | `60329f8fd7c80a1f206709944d8bfa0c72d6609daa78cbe4924fc50171eae27d` |
+| [ReColor_v0.9.0_macOS_AppleSilicon.zip](ReColor_v0.9.0_macOS_AppleSilicon.zip?raw=1) | 0.9.0 (beta), macOS Apple Silicon (experimental) | `a8afa30e5d851402b36a10fe7eac6f0843c2dc0d7e84cd00481fb9a0cd7a2155` |
+| [ReColor_v0.9.0_macOS_Intel.zip](ReColor_v0.9.0_macOS_Intel.zip?raw=1) | 0.9.0 (beta), macOS Intel (experimental) | `e09ddd2ead31d275f006b275099d24d2f1bab5291a3789942cb30a28e9153028` |
+| [ReColor_v0.9.0_Linux_x64.tar.gz](ReColor_v0.9.0_Linux_x64.tar.gz?raw=1) | 0.9.0 (beta), Linux x64 (experimental) | `fa8179ae210be96852a01aab6a85c12ef22a265f8f80351b39cf7a6747f383aa` |
 
 Unzip and run `ReColor.exe` (Windows 10/11 64-bit, .NET Desktop Runtime 8). macOS: unzip and drag `ReColor.app` into Applications (macOS 12+). Linux: unpack, `chmod +x ReColor`, `./ReColor`. See the main [README](../README.md).
 
 ## Changes
 
+- **0.9.0** — **Match by zone** (new setting, on by default): ReColor now looks at where each colour is on the model. Colour mixes are kept for near-vertical walls, where Bambu's layer alternation actually blends (Bambu Studio advises against mixes on top, bottom and sloped surfaces); a colour mostly on flat faces gets the closest spool. Two different neighbouring colours are no longer sent to the same spool when another close spool or mix keeps the border visible, so small details stay visible. The result list says why a colour got a farther match. On test models (4 models × 3 spool sets), the colour actually seen on the print came 10 % closer on average, and the borders lost between distinct colours went from 6.3 % to 2.0 %.
 - **0.8.3** — glTF texture transforms (KHR_texture_transform: offset, rotation, scale) are applied instead of ignored, so such textures give the right colours. Small models show their exact triangle count (“526 triangles” instead of “0.00 M triangles”). New screenshots with free CC0 models by Kenney.
 - **0.8.2** — Code review fixes: an unpainted area of a painted 3MF keeps its own colours (vertex colours) instead of turning white; PLY files separated by tabs are read; clearer errors for damaged OBJ files and printer messages; the export check no longer stops on a project whose filament count differs; the preview highlight is cleared when another file is opened; texts updated (no more mention of removed buttons, empty preview and disclaimer now describe models and the automatic simplification). Disclaimer updated: it must be accepted again.
 - **0.8.1** — The printer information line now wraps to the width of the panel instead of being cut off (Windows). New screenshots.

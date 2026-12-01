@@ -40,11 +40,11 @@ At first start, the disclaimer must be read and accepted:
 
 ## Download
 
-**Latest version: 0.8.3 (beta)** — [release notes](../../releases/tag/v0.8.3)
+**Latest version: 0.9.0 (beta)** — [release notes](../../releases/tag/v0.9.0)
 
-**[⬇ Download ReColor v0.8.3 (beta) for Windows](download/ReColor_v0.8.3.zip?raw=1)** — unzip it and run `ReColor.exe`.
+**[⬇ Download ReColor v0.9.0 (beta) for Windows](download/ReColor_v0.9.0.zip?raw=1)** — unzip it and run `ReColor.exe`.
 
-[![VirusTotal: 0/65 detections](https://img.shields.io/badge/VirusTotal-0%2F65%20detections-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/7af62644352756f7a9a413d0ea1c120d9bc6adaac755fc359cbf3ab5238200ba/detection) — antivirus scan of `ReColor_v0.8.3.zip` (1 December 2026, SHA-256 `7af62644…238200ba`).
+VirusTotal scan of `ReColor_v0.9.0.zip`: in progress.
 
 The release is also on the [Releases](../../releases) page, and the Windows, macOS and Linux files are in the [`download/`](download/) folder (only the latest version is kept).
 
@@ -58,8 +58,8 @@ The macOS version has the same features as Windows. Download it from the [`downl
 
 | File | For |
 |---|---|
-| [`ReColor_v0.8.3_macOS_AppleSilicon.zip`](download/ReColor_v0.8.3_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
-| [`ReColor_v0.8.3_macOS_Intel.zip`](download/ReColor_v0.8.3_macOS_Intel.zip?raw=1) | Mac with Intel processor |
+| [`ReColor_v0.9.0_macOS_AppleSilicon.zip`](download/ReColor_v0.9.0_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
+| [`ReColor_v0.9.0_macOS_Intel.zip`](download/ReColor_v0.9.0_macOS_Intel.zip?raw=1) | Mac with Intel processor |
 
 - **macOS 12 Monterey or newer.** Nothing else to install: .NET is included.
 - Unzip, drag `ReColor.app` into **Applications**.
@@ -76,7 +76,7 @@ The Linux version has the same features as macOS. Download it from the [`downloa
 
 | File | For |
 |---|---|
-| [`ReColor_v0.8.3_Linux_x64.tar.gz`](download/ReColor_v0.8.3_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
+| [`ReColor_v0.9.0_Linux_x64.tar.gz`](download/ReColor_v0.9.0_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
 
 - Nothing else to install: .NET is included. Needs a desktop session (X11, or Wayland with XWayland).
 - Unpack the archive, then:
@@ -104,6 +104,7 @@ At first start, read the disclaimer and accept it (it can be read again later fr
    - *Automatic colour mixing*, *max colour mixes*, *2 or 3 filaments per mix*, *ratio step*.
    - *Minimum gain*: a mix is only added if it brings the colour at least this ΔE closer than the best spool.
    - *Keep every spool*: each AMS slot becomes a filament of the project (1:1 mapping).
+   - *Match by zone* (on by default): ReColor looks at where each colour is on the model. **Colour mixes are kept for near-vertical walls**: Bambu Studio mixes colours by alternating layers, which only blends on walls and is not recommended on top, bottom or sloped surfaces, where the separate filaments show. A colour that is mostly on flat faces gets the closest spool instead. **Neighbouring colours are kept apart**: two different colours that touch are not sent to the same spool when another close spool or mix can keep the border visible, so small details (eyes, stripes, lettering) do not disappear into the area around them. The result list says why a colour got a farther match (“flat faces: no mix”, “kept apart from F3”).
 4. **Result**: computed for the selected printer. With several printers, a *Comparison* line gives the average ΔE reached with each printer's spools (the closest is marked “best”); pick another printer in the list to see its result. Each original colour is listed with the spool or mix chosen, its ΔE and its share of the surface. Hover a row to highlight those areas in both views.
 5. **Export recoloured 3MF…**: the suggested file name contains the printer name (e.g. `robot_H3C.3mf`). The original is never modified.
 
@@ -126,6 +127,7 @@ Numbers are always written the Bambu way (0.35, never 0,35), whatever the langua
 ## Good to know
 
 - **Colour mixes** need Bambu Studio 2.5.3 or newer. Each mix alternates its filaments layer by layer: with fewer nozzles than spools used in the mixes (always the case on a single-nozzle printer), that means many filament changes and a lot of purge. The app warns you, based on the printer's nozzle count.
+- **Colour mixes** blend only on walls: on top and bottom surfaces the visible layer is a single filament, and on gentle slopes the layers show as stripes. With *Match by zone*, ReColor only counts a mix as matching on the near-vertical parts of each colour, so a colour mostly on flat faces gets a spool.
 - The mix preview uses the same model as Bambu Studio (filament-mixer). It matches Bambu's colours exactly for most mixes; cyan + magenta mixes look duller in Bambu.
 - **Converted models** (GLB, OBJ, PLY, other 3MF): check size and orientation in Bambu Studio. When the built-in template was used (warning shown), select your printer in Bambu Studio (the colours are kept). Compressed glTF (Draco, meshopt) is not supported: export it again without compression. A model larger than the build volume is reported.
 - **Flushing volumes** are taken from the closest colour pairs of the original project: click "Auto" in Bambu Studio to recalculate them.
