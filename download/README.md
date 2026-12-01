@@ -2,15 +2,16 @@
 
 | File | Version | SHA-256 |
 |---|---|---|
-| [ReColor_v0.8.2.zip](ReColor_v0.8.2.zip?raw=1) | 0.8.2 (beta), Windows — [VirusTotal: 0/66](https://www.virustotal.com/gui/file/400f9e055c905d753ae0a94b2eb695de3e16c50c30c36633c061020d47427f8f/detection) | `400f9e055c905d753ae0a94b2eb695de3e16c50c30c36633c061020d47427f8f` |
-| [ReColor_v0.8.2_macOS_AppleSilicon.zip](ReColor_v0.8.2_macOS_AppleSilicon.zip?raw=1) | 0.8.2 (beta), macOS Apple Silicon (experimental) | `d496afcb3cffe61614810c0afaf5951189b29259733b9a9911cb6cfa0fa8914f` |
-| [ReColor_v0.8.2_macOS_Intel.zip](ReColor_v0.8.2_macOS_Intel.zip?raw=1) | 0.8.2 (beta), macOS Intel (experimental) | `9389fd083d96aa4b3ad1543420348e2b727fab9bd35d6988f4e0634d06406aa6` |
-| [ReColor_v0.8.2_Linux_x64.tar.gz](ReColor_v0.8.2_Linux_x64.tar.gz?raw=1) | 0.8.2 (beta), Linux x64 (experimental) | `8b9914e39c3b751b2544047c39b0da8ba78c1c83fdc58585184230555a1e904e` |
+| [ReColor_v0.8.3.zip](ReColor_v0.8.3.zip?raw=1) | 0.8.3 (beta), Windows | `7af62644352756f7a9a413d0ea1c120d9bc6adaac755fc359cbf3ab5238200ba` |
+| [ReColor_v0.8.3_macOS_AppleSilicon.zip](ReColor_v0.8.3_macOS_AppleSilicon.zip?raw=1) | 0.8.3 (beta), macOS Apple Silicon (experimental) | `000059cd89d96729440691fd827fca489c88b30eb9c917f2f8baf2a63d226074` |
+| [ReColor_v0.8.3_macOS_Intel.zip](ReColor_v0.8.3_macOS_Intel.zip?raw=1) | 0.8.3 (beta), macOS Intel (experimental) | `503bd1773fa8f0248fc60de382a1c115e3151dfe208a76f792c06655f51a521f` |
+| [ReColor_v0.8.3_Linux_x64.tar.gz](ReColor_v0.8.3_Linux_x64.tar.gz?raw=1) | 0.8.3 (beta), Linux x64 (experimental) | `b881567f3d6214e5e493822ffeefe3f7a5cc3d49fa64c9487889ad325820f641` |
 
 Unzip and run `ReColor.exe` (Windows 10/11 64-bit, .NET Desktop Runtime 8). macOS: unzip and drag `ReColor.app` into Applications (macOS 12+). Linux: unpack, `chmod +x ReColor`, `./ReColor`. See the main [README](../README.md).
 
 ## Changes
 
+- **0.8.3** — glTF texture transforms (KHR_texture_transform: offset, rotation, scale) are applied instead of ignored, so such textures give the right colours. Small models show their exact triangle count (“526 triangles” instead of “0.00 M triangles”). New screenshots with free CC0 models by Kenney.
 - **0.8.2** — Code review fixes: an unpainted area of a painted 3MF keeps its own colours (vertex colours) instead of turning white; PLY files separated by tabs are read; clearer errors for damaged OBJ files and printer messages; the export check no longer stops on a project whose filament count differs; the preview highlight is cleared when another file is opened; texts updated (no more mention of removed buttons, empty preview and disclaimer now describe models and the automatic simplification). Disclaimer updated: it must be accepted again.
 - **0.8.1** — The printer information line now wraps to the width of the panel instead of being cut off (Windows). New screenshots.
 - **0.8.0** — **Automatic simplification** (new default in Import settings): removes the triangles the shape does not need while keeping the surface within about 0.05 mm of the original, far below what a printer can show; colours are painted again from the original model, so nothing visible is lost. Very detailed models (scans, AI-generated models) get much lighter: a 373,728-triangle test model went down to 27,083 triangles with the same colour accuracy. *Keep a percentage of triangles* is still available and now keeps open borders in place (much smaller shape changes). Colours of thin parts are taken from the right side. Simplification of large models is much faster.

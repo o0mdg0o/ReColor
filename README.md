@@ -16,6 +16,8 @@ For **Windows**, and **macOS** and **Linux** (experimental).
 
 ## Screenshots
 
+The models shown are free models in the public domain (CC0) by [Kenney](https://kenney.nl): the robot of the 3D Platformer Starter Kit and the red truck of the Racing Starter Kit.
+
 A Bambu Studio project recoloured to the spools of the selected printer, original on the left, result on the right:
 
 ![ReColor: original model on the left, recoloured to the AMS spools on the right](images/screenshot-main.png)
@@ -38,9 +40,9 @@ At first start, the disclaimer must be read and accepted:
 
 ## Download
 
-**Latest version: 0.8.2 (beta)** — [release notes](../../releases/tag/v0.8.2)
+**Latest version: 0.8.3 (beta)** — [release notes](../../releases/tag/v0.8.3)
 
-**[⬇ Download ReColor v0.8.2 (beta) for Windows](download/ReColor_v0.8.2.zip?raw=1)** — unzip it and run `ReColor.exe`.
+**[⬇ Download ReColor v0.8.3 (beta) for Windows](download/ReColor_v0.8.3.zip?raw=1)** — unzip it and run `ReColor.exe`.
 
 [![VirusTotal: 0/66 detections](https://img.shields.io/badge/VirusTotal-0%2F66%20detections-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/400f9e055c905d753ae0a94b2eb695de3e16c50c30c36633c061020d47427f8f/detection) — antivirus scan of `ReColor_v0.8.2.zip` (1 December 2026, SHA-256 `400f9e05…47427f8f`).
 
@@ -56,8 +58,8 @@ The macOS version has the same features as Windows. Download it from the [`downl
 
 | File | For |
 |---|---|
-| [`ReColor_v0.8.2_macOS_AppleSilicon.zip`](download/ReColor_v0.8.2_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
-| [`ReColor_v0.8.2_macOS_Intel.zip`](download/ReColor_v0.8.2_macOS_Intel.zip?raw=1) | Mac with Intel processor |
+| [`ReColor_v0.8.3_macOS_AppleSilicon.zip`](download/ReColor_v0.8.3_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
+| [`ReColor_v0.8.3_macOS_Intel.zip`](download/ReColor_v0.8.3_macOS_Intel.zip?raw=1) | Mac with Intel processor |
 
 - **macOS 12 Monterey or newer.** Nothing else to install: .NET is included.
 - Unzip, drag `ReColor.app` into **Applications**.
@@ -74,7 +76,7 @@ The Linux version has the same features as macOS. Download it from the [`downloa
 
 | File | For |
 |---|---|
-| [`ReColor_v0.8.2_Linux_x64.tar.gz`](download/ReColor_v0.8.2_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
+| [`ReColor_v0.8.3_Linux_x64.tar.gz`](download/ReColor_v0.8.3_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
 
 - Nothing else to install: .NET is included. Needs a desktop session (X11, or Wayland with XWayland).
 - Unpack the archive, then:
@@ -103,7 +105,7 @@ At first start, read the disclaimer and accept it (it can be read again later fr
    - *Minimum gain*: a mix is only added if it brings the colour at least this ΔE closer than the best spool.
    - *Keep every spool*: each AMS slot becomes a filament of the project (1:1 mapping).
 4. **Result**: computed for the selected printer. With several printers, a *Comparison* line gives the average ΔE reached with each printer's spools (the closest is marked “best”); pick another printer in the list to see its result. Each original colour is listed with the spool or mix chosen, its ΔE and its share of the surface. Hover a row to highlight those areas in both views.
-5. **Export recoloured 3MF…**: the suggested file name contains the printer name (e.g. `hummingbird_H2S.3mf`). The original is never modified.
+5. **Export recoloured 3MF…**: the suggested file name contains the printer name (e.g. `robot_H3C.3mf`). The original is never modified.
 
 Mouse in the preview: left drag = orbit, right drag = pan, wheel = zoom, double-click = reset view.
 
