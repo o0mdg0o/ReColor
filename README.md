@@ -16,23 +16,25 @@ For **Windows**, and **macOS** and **Linux** (experimental).
 
 ## Screenshots
 
-Any coloured model can be opened: here a textured GLB, converted into a painted Bambu Studio project and recoloured to the AMS spools:
+A Bambu Studio project recoloured to the spools of the selected printer, original on the left, result on the right:
 
-![A textured GLB converted into a painted Bambu Studio project](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@93c647717659/images/screenshot-convert.png)
-
-![ReColor: original model on the left, recoloured to the AMS spools on the right](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@93c647717659/images/screenshot-main.png?v=0.8.1)
+![ReColor: original model on the left, recoloured to the AMS spools on the right](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@86b7712208ed/images/screenshot-main.png)
 
 Hover a row of the result to highlight, in both views, every area that goes to that spool or mix:
 
-![Hovering a mix highlights its areas in both views](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@93c647717659/images/screenshot-highlight.png)
+![Hovering a mix highlights its areas in both views](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@86b7712208ed/images/screenshot-highlight.png)
 
 Every export is reloaded and checked before the file is written:
 
-![Export checks](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@93c647717659/images/screenshot-export.png)
+![Export checks](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@86b7712208ed/images/screenshot-export.png)
+
+Any coloured model can be opened: here a textured GLB, converted into a painted Bambu Studio project and recoloured to the AMS spools:
+
+![A textured GLB converted into a painted Bambu Studio project](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@86b7712208ed/images/screenshot-convert.png)
 
 At first start, the disclaimer must be read and accepted:
 
-![Disclaimer shown at first start](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@93c647717659/images/screenshot-disclaimer.png)
+![Disclaimer shown at first start](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@86b7712208ed/images/screenshot-disclaimer.png)
 
 ## Download
 
@@ -42,7 +44,7 @@ At first start, the disclaimer must be read and accepted:
 
 [![VirusTotal: 0/66 detections](https://img.shields.io/badge/VirusTotal-0%2F66%20detections-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/400f9e055c905d753ae0a94b2eb695de3e16c50c30c36633c061020d47427f8f/detection) — antivirus scan of `ReColor_v0.8.2.zip` (1 December 2026, SHA-256 `400f9e05…47427f8f`).
 
-All versions are in [Releases](../../releases). The current Windows, macOS and Linux versions are also in the [`download/`](download/) folder.
+The release is also on the [Releases](../../releases) page, and the Windows, macOS and Linux files are in the [`download/`](download/) folder (only the latest version is kept).
 
 - **Windows 10 / 11, 64-bit.**
 - Requires the **.NET Desktop Runtime 8** (or newer). If it is missing, Windows offers to download it the first time you start the app.
@@ -83,10 +85,9 @@ The Linux version has the same features as macOS. Download it from the [`downloa
   `./install-menu.sh` adds it to your applications menu.
 - ⚠️ **Experimental:** tested on a virtual desktop, not yet on many real Linux machines. Please report any problem in [Issues](../../issues).
 
-![ReColor on Linux](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@93c647717659/images/screenshot-linux.png)
+![ReColor on Linux](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@86b7712208ed/images/screenshot-linux.png)
 
 ## How to use
-
 
 At first start, read the disclaimer and accept it (it can be read again later from the status bar).
 
