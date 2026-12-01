@@ -36,9 +36,9 @@ At first start, the disclaimer must be read and accepted:
 
 ## Download
 
-**Latest version: 0.8.1 (beta)** — [release notes](../../releases/tag/v0.8.1)
+**Latest version: 0.8.2 (beta)** — [release notes](../../releases/tag/v0.8.2)
 
-**[⬇ Download ReColor v0.8.1 (beta) for Windows](download/ReColor_v0.8.1.zip?raw=1)** — unzip it and run `ReColor.exe`.
+**[⬇ Download ReColor v0.8.2 (beta) for Windows](download/ReColor_v0.8.2.zip?raw=1)** — unzip it and run `ReColor.exe`.
 
 [![VirusTotal: 0/66 detections](https://img.shields.io/badge/VirusTotal-0%2F66%20detections-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/7dfa5206dd835207acf6c59d9e91b397cb5d7709cdea1042f9c39ca348ddd91c/detection) — antivirus scan of `ReColor_v0.8.1.zip` (1 December 2026, SHA-256 `7dfa5206…48ddd91c`).
 
@@ -54,8 +54,8 @@ The macOS version has the same features as Windows. Download it from the [`downl
 
 | File | For |
 |---|---|
-| [`ReColor_v0.8.1_macOS_AppleSilicon.zip`](download/ReColor_v0.8.1_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
-| [`ReColor_v0.8.1_macOS_Intel.zip`](download/ReColor_v0.8.1_macOS_Intel.zip?raw=1) | Mac with Intel processor |
+| [`ReColor_v0.8.2_macOS_AppleSilicon.zip`](download/ReColor_v0.8.2_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
+| [`ReColor_v0.8.2_macOS_Intel.zip`](download/ReColor_v0.8.2_macOS_Intel.zip?raw=1) | Mac with Intel processor |
 
 - **macOS 12 Monterey or newer.** Nothing else to install: .NET is included.
 - Unzip, drag `ReColor.app` into **Applications**.
@@ -72,7 +72,7 @@ The Linux version has the same features as macOS. Download it from the [`downloa
 
 | File | For |
 |---|---|
-| [`ReColor_v0.8.1_Linux_x64.tar.gz`](download/ReColor_v0.8.1_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
+| [`ReColor_v0.8.2_Linux_x64.tar.gz`](download/ReColor_v0.8.2_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
 
 - Nothing else to install: .NET is included. Needs a desktop session (X11, or Wayland with XWayland).
 - Unpack the archive, then:

@@ -2,15 +2,16 @@
 
 | File | Version | SHA-256 |
 |---|---|---|
-| [ReColor_v0.8.1.zip](ReColor_v0.8.1.zip?raw=1) | 0.8.1 (beta), Windows — [VirusTotal: 0/66](https://www.virustotal.com/gui/file/7dfa5206dd835207acf6c59d9e91b397cb5d7709cdea1042f9c39ca348ddd91c/detection) | `7dfa5206dd835207acf6c59d9e91b397cb5d7709cdea1042f9c39ca348ddd91c` |
-| [ReColor_v0.8.1_macOS_AppleSilicon.zip](ReColor_v0.8.1_macOS_AppleSilicon.zip?raw=1) | 0.8.1 (beta), macOS Apple Silicon (experimental) | `e4a62f3390b407259a2d485a7df4b786b5b4ab6dc534842728a3fbddcb13614e` |
-| [ReColor_v0.8.1_macOS_Intel.zip](ReColor_v0.8.1_macOS_Intel.zip?raw=1) | 0.8.1 (beta), macOS Intel (experimental) | `0490721bd9d273f8fb2ccc11702bdb1f47b86487db224e6988514d3931584a19` |
-| [ReColor_v0.8.1_Linux_x64.tar.gz](ReColor_v0.8.1_Linux_x64.tar.gz?raw=1) | 0.8.1 (beta), Linux x64 (experimental) | `8b3b6cbb393f29141369f1e35adaab7bfb15bcb464f4bb3d543abcb666043715` |
+| [ReColor_v0.8.2.zip](ReColor_v0.8.2.zip?raw=1) | 0.8.2 (beta), Windows | `400f9e055c905d753ae0a94b2eb695de3e16c50c30c36633c061020d47427f8f` |
+| [ReColor_v0.8.2_macOS_AppleSilicon.zip](ReColor_v0.8.2_macOS_AppleSilicon.zip?raw=1) | 0.8.2 (beta), macOS Apple Silicon (experimental) | `d496afcb3cffe61614810c0afaf5951189b29259733b9a9911cb6cfa0fa8914f` |
+| [ReColor_v0.8.2_macOS_Intel.zip](ReColor_v0.8.2_macOS_Intel.zip?raw=1) | 0.8.2 (beta), macOS Intel (experimental) | `9389fd083d96aa4b3ad1543420348e2b727fab9bd35d6988f4e0634d06406aa6` |
+| [ReColor_v0.8.2_Linux_x64.tar.gz](ReColor_v0.8.2_Linux_x64.tar.gz?raw=1) | 0.8.2 (beta), Linux x64 (experimental) | `8b9914e39c3b751b2544047c39b0da8ba78c1c83fdc58585184230555a1e904e` |
 
 Unzip and run `ReColor.exe` (Windows 10/11 64-bit, .NET Desktop Runtime 8). macOS: unzip and drag `ReColor.app` into Applications (macOS 12+). Linux: unpack, `chmod +x ReColor`, `./ReColor`. See the main [README](../README.md).
 
 ## Changes
 
+- **0.8.2** — Code review fixes: an unpainted area of a painted 3MF keeps its own colours (vertex colours) instead of turning white; PLY files separated by tabs are read; clearer errors for damaged OBJ files and printer messages; the export check no longer stops on a project whose filament count differs; the preview highlight is cleared when another file is opened; texts updated (no more mention of removed buttons, empty preview and disclaimer now describe models and the automatic simplification). Disclaimer updated: it must be accepted again.
 - **0.8.1** — The printer information line now wraps to the width of the panel instead of being cut off (Windows). New screenshots.
 - **0.8.0** — **Automatic simplification** (new default in Import settings): removes the triangles the shape does not need while keeping the surface within about 0.05 mm of the original, far below what a printer can show; colours are painted again from the original model, so nothing visible is lost. Very detailed models (scans, AI-generated models) get much lighter: a 373,728-triangle test model went down to 27,083 triangles with the same colour accuracy. *Keep a percentage of triangles* is still available and now keeps open borders in place (much smaller shape changes). Colours of thin parts are taken from the right side. Simplification of large models is much faster.
 - **0.7.0** — **Printers taken from Bambu Studio automatically**: no more manual printers, spools or nozzle count. At start, ReColor reads your printers from Bambu Studio and the spools loaded in their AMS over the local network (last AMS sync used when a printer does not answer); **Refresh from Bambu Studio** reads them again. Opening a Bambu Studio project selects the printer it was made for. Converted models (GLB, OBJ, PLY, other 3MF) use the settings of your latest Bambu Studio project for the selected printer (built-in template otherwise), and are converted again when you choose another printer. Removed: manual spool editing, printer presets, **+** / **Rename…** / **×**, nozzle count, template chooser in Import settings. Disclaimer updated: it must be accepted again.
