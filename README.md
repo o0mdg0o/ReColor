@@ -18,27 +18,27 @@ For **Windows**, and **macOS** and **Linux** (experimental).
 
 Any coloured model can be opened: here a textured GLB, converted into a painted Bambu Studio project and recoloured to the AMS spools:
 
-![A textured GLB converted into a painted Bambu Studio project](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@6ca9b759dd26/images/screenshot-convert.png)
+![A textured GLB converted into a painted Bambu Studio project](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@93c647717659/images/screenshot-convert.png)
 
-![ReColor: original model on the left, recoloured to the AMS spools on the right](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@34da70f2f0ef/images/screenshot-main.png)
+![ReColor: original model on the left, recoloured to the AMS spools on the right](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@93c647717659/images/screenshot-main.png)
 
 Hover a row of the result to highlight, in both views, every area that goes to that spool or mix:
 
-![Hovering a mix highlights its areas in both views](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@34da70f2f0ef/images/screenshot-highlight.png)
+![Hovering a mix highlights its areas in both views](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@93c647717659/images/screenshot-highlight.png)
 
 Every export is reloaded and checked before the file is written:
 
-![Export checks](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@34da70f2f0ef/images/screenshot-export.png)
+![Export checks](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@93c647717659/images/screenshot-export.png)
 
 At first start, the disclaimer must be read and accepted:
 
-![Disclaimer shown at first start](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@34da70f2f0ef/images/screenshot-disclaimer.png)
+![Disclaimer shown at first start](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@93c647717659/images/screenshot-disclaimer.png)
 
 ## Download
 
-**Latest version: 0.8.0 (beta)** — [release notes](../../releases/tag/v0.8.0)
+**Latest version: 0.8.1 (beta)** — [release notes](../../releases/tag/v0.8.1)
 
-**[⬇ Download ReColor v0.8.0 (beta) for Windows](download/ReColor_v0.8.0.zip?raw=1)** — unzip it and run `ReColor.exe`.
+**[⬇ Download ReColor v0.8.1 (beta) for Windows](download/ReColor_v0.8.1.zip?raw=1)** — unzip it and run `ReColor.exe`.
 
 [![VirusTotal: 0/53 detections](https://img.shields.io/badge/VirusTotal-0%2F53%20detections-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/744d3aefe98b3774cdb08b11c9215e169bbfcb983e3a538a773ad5badee08436/detection) — antivirus scan of `ReColor_v0.8.0.zip` (1 December 2026, SHA-256 `744d3aef…ee08436`).
 
@@ -54,8 +54,8 @@ The macOS version has the same features as Windows. Download it from the [`downl
 
 | File | For |
 |---|---|
-| [`ReColor_v0.8.0_macOS_AppleSilicon.zip`](download/ReColor_v0.8.0_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
-| [`ReColor_v0.8.0_macOS_Intel.zip`](download/ReColor_v0.8.0_macOS_Intel.zip?raw=1) | Mac with Intel processor |
+| [`ReColor_v0.8.1_macOS_AppleSilicon.zip`](download/ReColor_v0.8.1_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
+| [`ReColor_v0.8.1_macOS_Intel.zip`](download/ReColor_v0.8.1_macOS_Intel.zip?raw=1) | Mac with Intel processor |
 
 - **macOS 12 Monterey or newer.** Nothing else to install: .NET is included.
 - Unzip, drag `ReColor.app` into **Applications**.
@@ -72,7 +72,7 @@ The Linux version has the same features as macOS. Download it from the [`downloa
 
 | File | For |
 |---|---|
-| [`ReColor_v0.8.0_Linux_x64.tar.gz`](download/ReColor_v0.8.0_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
+| [`ReColor_v0.8.1_Linux_x64.tar.gz`](download/ReColor_v0.8.1_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
 
 - Nothing else to install: .NET is included. Needs a desktop session (X11, or Wayland with XWayland).
 - Unpack the archive, then:
@@ -83,7 +83,7 @@ The Linux version has the same features as macOS. Download it from the [`downloa
   `./install-menu.sh` adds it to your applications menu.
 - ⚠️ **Experimental:** tested on a virtual desktop, not yet on many real Linux machines. Please report any problem in [Issues](../../issues).
 
-![ReColor on Linux](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@4dae8c464c3e/images/screenshot-linux.png)
+![ReColor on Linux](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@93c647717659/images/screenshot-linux.png)
 
 ## How to use
 
