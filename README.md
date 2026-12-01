@@ -36,9 +36,9 @@ At first start, the disclaimer must be read and accepted:
 
 ## Download
 
-**Latest version: 0.7.0 (beta)** — [release notes](../../releases/tag/v0.7.0)
+**Latest version: 0.8.0 (beta)** — [release notes](../../releases/tag/v0.8.0)
 
-**[⬇ Download ReColor v0.7.0 (beta) for Windows](download/ReColor_v0.7.0.zip?raw=1)** — unzip it and run `ReColor.exe`.
+**[⬇ Download ReColor v0.8.0 (beta) for Windows](download/ReColor_v0.8.0.zip?raw=1)** — unzip it and run `ReColor.exe`.
 
 All versions are in [Releases](../../releases). The current Windows, macOS and Linux versions are also in the [`download/`](download/) folder.
 
@@ -52,8 +52,8 @@ The macOS version has the same features as Windows. Download it from the [`downl
 
 | File | For |
 |---|---|
-| [`ReColor_v0.7.0_macOS_AppleSilicon.zip`](download/ReColor_v0.7.0_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
-| [`ReColor_v0.7.0_macOS_Intel.zip`](download/ReColor_v0.7.0_macOS_Intel.zip?raw=1) | Mac with Intel processor |
+| [`ReColor_v0.8.0_macOS_AppleSilicon.zip`](download/ReColor_v0.8.0_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
+| [`ReColor_v0.8.0_macOS_Intel.zip`](download/ReColor_v0.8.0_macOS_Intel.zip?raw=1) | Mac with Intel processor |
 
 - **macOS 12 Monterey or newer.** Nothing else to install: .NET is included.
 - Unzip, drag `ReColor.app` into **Applications**.
@@ -70,7 +70,7 @@ The Linux version has the same features as macOS. Download it from the [`downloa
 
 | File | For |
 |---|---|
-| [`ReColor_v0.7.0_Linux_x64.tar.gz`](download/ReColor_v0.7.0_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
+| [`ReColor_v0.8.0_Linux_x64.tar.gz`](download/ReColor_v0.8.0_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
 
 - Nothing else to install: .NET is included. Needs a desktop session (X11, or Wayland with XWayland).
 - Unpack the archive, then:
@@ -91,7 +91,7 @@ At first start, read the disclaimer and accept it (it can be read again later fr
 1. **Open model…**, or drop the file onto the window (you can also use "Open with").
    - A **Bambu Studio project** (.3mf, also Orca Slicer) is recoloured as is.
    - Any other **coloured model** is first converted into a Bambu Studio project: **GLB / glTF** (textures, vertex colours, materials), **OBJ** + MTL + texture, **PLY** with colours, **3MF** from PrusaSlicer (painted colours) or with 3MF colours. Its textures and colours are painted onto the model (detail about 0.4 mm), then matched with your spools like any project.
-   - **Import settings…** (converted models): size (largest side), up axis, **simplification** (*Keep triangles %*: fewer triangles, colours painted again on the simplified model), painting detail, number of model colours. The converted project uses the settings (printer, process, filaments) of the selected printer, taken from your latest Bambu Studio project for that printer; choosing another printer in the list converts the model again with its settings. If Bambu Studio has no recent project for that printer, a built-in template is used: open and save any project for it in Bambu Studio once.
+   - **Import settings…** (converted models): size (largest side), up axis, **simplification** (*Automatic*, the default: removes the triangles the shape does not need while keeping the surface within about 0.05 mm of the original, far below what a printer can show; very detailed models such as scans or AI-generated models get much lighter with no visible change. *Keep a percentage of triangles* forces a number of triangles and can change the shape. In both cases the colours are painted again from the original model), painting detail, number of model colours. The converted project uses the settings (printer, process, filaments) of the selected printer, taken from your latest Bambu Studio project for that printer; choosing another printer in the list converts the model again with its settings. If Bambu Studio has no recent project for that printer, a built-in template is used: open and save any project for it in Bambu Studio once.
 2. **My printers (from Bambu Studio)**: nothing to enter. At start, ReColor takes your printers from Bambu Studio (model, number of nozzles, e.g. 9 on an H3C) and reads the spools loaded in their AMS over the local network (read only: the app only asks the printer for its status). A printer that does not answer gets the colours of its last AMS sync in Bambu Studio, marked as possibly outdated. **Refresh from Bambu Studio** reads everything again and, for a printer not found on the network, asks its IP address (printer screen: Settings → Network / WLAN). Your printers must have been connected once in Bambu Studio (Device tab) and be on the same network as this computer. Windows may ask to allow ReColor on private networks: allow it, it is needed to find the printers.
    - When you open a Bambu Studio project, the printer it was made for is selected automatically (when it is one of yours).
 3. **Settings** (instant recalculation):
