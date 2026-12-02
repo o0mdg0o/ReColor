@@ -2,7 +2,7 @@
 
 | File | Version | SHA-256 |
 |---|---|---|
-| [ReColor_v0.15.0.zip](ReColor_v0.15.0.zip?raw=1) | 0.15.0 (beta), Windows — VirusTotal: pending | `aaa4dd328de444f2b01010ffae7ae7e2141acab1ced58622130916c0e3f5c1c7` |
+| [ReColor_v0.15.0.zip](ReColor_v0.15.0.zip?raw=1) | 0.15.0 (beta), Windows — [VirusTotal: 0/67](https://www.virustotal.com/gui/file/aaa4dd328de444f2b01010ffae7ae7e2141acab1ced58622130916c0e3f5c1c7/detection) | `aaa4dd328de444f2b01010ffae7ae7e2141acab1ced58622130916c0e3f5c1c7` |
 | [ReColor_v0.15.0_macOS_AppleSilicon.zip](ReColor_v0.15.0_macOS_AppleSilicon.zip?raw=1) | 0.15.0 (beta), macOS Apple Silicon (experimental) | `eb9f92a5f7ebea21cc9d2d160d4575c1f795bd8558e80ef7513e077fb5d34b2b` |
 | [ReColor_v0.15.0_macOS_Intel.zip](ReColor_v0.15.0_macOS_Intel.zip?raw=1) | 0.15.0 (beta), macOS Intel (experimental) | `d152f3b61321e369f64c77a1ba08e71987567a487e0fd3db8f8a405e73400979` |
 | [ReColor_v0.15.0_Linux_x64.tar.gz](ReColor_v0.15.0_Linux_x64.tar.gz?raw=1) | 0.15.0 (beta), Linux x64 (experimental) | `5e0fa2c65d2b44d0c4ed395b90ad6db55db31d85b07ce7735db77af72d6c67f4` |

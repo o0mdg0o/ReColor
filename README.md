@@ -44,7 +44,7 @@ At first start, the disclaimer must be read and accepted:
 
 **[⬇ Download ReColor v0.15.0 (beta) for Windows](download/ReColor_v0.15.0.zip?raw=1)** — unzip it and run `ReColor.exe`.
 
-VirusTotal scan of `ReColor_v0.15.0.zip`: in progress.
+[![VirusTotal: 0/67 detections](https://img.shields.io/badge/VirusTotal-0%2F67%20detections-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/aaa4dd328de444f2b01010ffae7ae7e2141acab1ced58622130916c0e3f5c1c7/detection) — antivirus scan of `ReColor_v0.15.0.zip` (2 December 2026, SHA-256 `aaa4dd32…e3f5c1c7`).
 
 The release is also on the [Releases](../../releases) page, and the Windows, macOS and Linux files are in the [`download/`](download/) folder (only the latest version is kept).
 
