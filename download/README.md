@@ -2,7 +2,7 @@
 
 | File | Version | SHA-256 |
 |---|---|---|
-| [ReColor_v0.12.0.zip](ReColor_v0.12.0.zip?raw=1) | 0.12.0 (beta), Windows — VirusTotal: pending | `cee9b2d262e3e0710d73324ddc912a959de2bb19defe583f3a7d9ea0b62a77b5` |
+| [ReColor_v0.12.0.zip](ReColor_v0.12.0.zip?raw=1) | 0.12.0 (beta), Windows — VirusTotal: pending | `c77605af229808016e1f1cf5c07d5682a7effff8ba56e353ebf0d71e1927bcca` |
 | [ReColor_v0.12.0_macOS_AppleSilicon.zip](ReColor_v0.12.0_macOS_AppleSilicon.zip?raw=1) | 0.12.0 (beta), macOS Apple Silicon (experimental) | `d64eb586839a80fd0702e87cfdf9ba99dd94fd1001f35410170985c2e92d2895` |
 | [ReColor_v0.12.0_macOS_Intel.zip](ReColor_v0.12.0_macOS_Intel.zip?raw=1) | 0.12.0 (beta), macOS Intel (experimental) | `4876a2caa257507499854c4f1a92423b77d99a2a78607ffbb3e7054ea367182c` |
 | [ReColor_v0.12.0_Linux_x64.tar.gz](ReColor_v0.12.0_Linux_x64.tar.gz?raw=1) | 0.12.0 (beta), Linux x64 (experimental) | `99421df981e3c0ffd9c6b7444768eaf991023178ba7181714ea3585d9a63385f` |
