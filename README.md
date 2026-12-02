@@ -40,11 +40,11 @@ At first start, the disclaimer must be read and accepted:
 
 ## Download
 
-**Latest version: 0.12.0 (beta)** — [release notes](../../releases/tag/v0.12.0)
+**Latest version: 0.13.0 (beta)** — [release notes](../../releases/tag/v0.13.0)
 
-**[⬇ Download ReColor v0.12.0 (beta) for Windows](download/ReColor_v0.12.0.zip?raw=1)** — unzip it and run `ReColor.exe`.
+**[⬇ Download ReColor v0.13.0 (beta) for Windows](download/ReColor_v0.13.0.zip?raw=1)** — unzip it and run `ReColor.exe`.
 
-[![VirusTotal: 0/66 detections](https://img.shields.io/badge/VirusTotal-0%2F66%20detections-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/c77605af229808016e1f1cf5c07d5682a7effff8ba56e353ebf0d71e1927bcca/detection) — antivirus scan of `ReColor_v0.12.0.zip` (2 December 2026, SHA-256 `c77605af…e1927bcca`).
+VirusTotal scan of `ReColor_v0.13.0.zip`: in progress.
 
 The release is also on the [Releases](../../releases) page, and the Windows, macOS and Linux files are in the [`download/`](download/) folder (only the latest version is kept).
 
@@ -58,8 +58,8 @@ The macOS version has the same features as Windows. Download it from the [`downl
 
 | File | For |
 |---|---|
-| [`ReColor_v0.12.0_macOS_AppleSilicon.zip`](download/ReColor_v0.12.0_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
-| [`ReColor_v0.12.0_macOS_Intel.zip`](download/ReColor_v0.12.0_macOS_Intel.zip?raw=1) | Mac with Intel processor |
+| [`ReColor_v0.13.0_macOS_AppleSilicon.zip`](download/ReColor_v0.13.0_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
+| [`ReColor_v0.13.0_macOS_Intel.zip`](download/ReColor_v0.13.0_macOS_Intel.zip?raw=1) | Mac with Intel processor |
 
 - **macOS 12 Monterey or newer.** Nothing else to install: .NET is included.
 - Unzip, drag `ReColor.app` into **Applications**.
@@ -76,7 +76,7 @@ The Linux version has the same features as macOS. Download it from the [`downloa
 
 | File | For |
 |---|---|
-| [`ReColor_v0.12.0_Linux_x64.tar.gz`](download/ReColor_v0.12.0_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
+| [`ReColor_v0.13.0_Linux_x64.tar.gz`](download/ReColor_v0.13.0_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
 
 - Nothing else to install: .NET is included. Needs a desktop session (X11, or Wayland with XWayland).
 - Unpack the archive, then:
@@ -110,6 +110,7 @@ At first start, read the disclaimer and accept it (it can be read again later fr
    - *Fewer colour changes* (Off / **Low**, the default / Medium / High): every layer printed with several colours needs colour changes, and they can take a large part of the print time. ReColor counts, layer by layer, the colours each choice needs, and estimates their time: about **60 s** per change when the filament has to be swapped and purged (one nozzle for several spools), about **3 s** when the printer has a nozzle for each spool (tool changers such as the H3C). With a level on, a model colour may get a slightly farther spool or mix when that removes many changes, for example a colour present on many layers merged into a close one; the result list then says “fewer colour changes”. Low accepts about 0.25 average ΔE per hour of changes saved, Medium 0.5, High 1 (High can print a model with far fewer colours). On test models with 8 spools and a single nozzle, Low divided the estimated changes by 3.5 on a detailed bird (33 h 48 → 9 h 46 of changes, for a colour seen on the print 1.1 ΔE farther on average) and by 4.4 on a textured helmet (2.2 ΔE farther), cut them by 13 % on a toy truck (0.1 ΔE farther), and left a simple robot unchanged.
 4. **Result**: computed for the selected printer. With several printers, a *Comparison* line gives the average ΔE reached with each printer's spools (the closest is marked “best”); pick another printer in the list to see its result. The second line also gives the estimated number of colour changes and the time they take on this printer (only the changes, not the whole print time), and the **wall pieces per layer** with how many times more they are than with the model in one colour. Above ×10, a warning says the paint is fragmented and suggests Smooth paint. Each original colour is listed with the spool or mix chosen, its ΔE and its share of the surface. Hover a row to highlight those areas in both views.
 5. **Export recoloured 3MF…**: the suggested file name contains the printer name (e.g. `robot_H3C.3mf`). The original is never modified.
+   - *Paint 2 mm deep* (next to the button, **on by default**): the painted colours go only 2 mm into the model and the inside prints with the object's own filament (Bambu Studio's “Maximum width of a segmented region”, which its settings do not show). Left at Bambu Studio's default, every painted spot is carried through the whole model, and the borders between these colour cells inside the model are printed as walls with travels between them. On an AI-generated textured model, this alone took the slicer's estimate from 1 day 13 h 24 min to 14 h 41 min, with the same look (the outside is unchanged; 1.2 mm gave the same time). A value already set in the project is kept.
    - *Purge into infill* (next to the button, off by default): turns on Bambu Studio's “Flush into objects' infill” in the exported project, so that purging after a filament change goes into the infill when possible: a smaller prime tower and a faster print. It needs the prime tower, and the purged colours can show through translucent walls.
    - When a model would need far fewer colour changes printed on its side (at least a quarter fewer, and at least 30), a tip under the settings says so and which way to rotate it in Bambu Studio. Only you can judge whether its shape, supports and look allow it.
 
