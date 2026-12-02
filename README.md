@@ -20,23 +20,23 @@ The models shown are free models in the public domain (CC0) by [Kenney](https://
 
 A Bambu Studio project recoloured to the spools of the selected printer, original on the left, result on the right:
 
-![ReColor: original model on the left, recoloured to the AMS spools on the right](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@af13e1c7804d/images/screenshot-main.png)
+![ReColor: original model on the left, recoloured to the AMS spools on the right](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@b62e27b68807/images/screenshot-main.png)
 
 Hover a row of the result to highlight, in both views, every area that goes to that spool or mix:
 
-![Hovering a mix highlights its areas in both views](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@af13e1c7804d/images/screenshot-highlight.png)
+![Hovering a mix highlights its areas in both views](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@b62e27b68807/images/screenshot-highlight.png)
 
 Every export is reloaded and checked before the file is written:
 
-![Export checks](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@af13e1c7804d/images/screenshot-export.png)
+![Export checks](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@b62e27b68807/images/screenshot-export.png)
 
 Any coloured model can be opened: here a textured GLB, converted into a painted Bambu Studio project and recoloured to the AMS spools:
 
-![A textured GLB converted into a painted Bambu Studio project](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@af13e1c7804d/images/screenshot-convert.png)
+![A textured GLB converted into a painted Bambu Studio project](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@b62e27b68807/images/screenshot-convert.png)
 
 At first start, the disclaimer must be read and accepted:
 
-![Disclaimer shown at first start](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@af13e1c7804d/images/screenshot-disclaimer.png)
+![Disclaimer shown at first start](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@b62e27b68807/images/screenshot-disclaimer.png)
 
 ## Download
 
@@ -87,7 +87,7 @@ The Linux version has the same features as macOS. Download it from the [`downloa
   `./install-menu.sh` adds it to your applications menu.
 - ⚠️ **Experimental:** tested on a virtual desktop, not yet on many real Linux machines. Please report any problem in [Issues](../../issues).
 
-![ReColor on Linux](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@af13e1c7804d/images/screenshot-linux.png)
+![ReColor on Linux](https://cdn.jsdelivr.net/gh/o0mdg0o/ReColor@b62e27b68807/images/screenshot-linux.png)
 
 ## How to use
 
