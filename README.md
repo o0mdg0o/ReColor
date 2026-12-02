@@ -40,11 +40,11 @@ At first start, the disclaimer must be read and accepted:
 
 ## Download
 
-**Latest version: 0.15.0 (beta)** — [release notes](../../releases/tag/v0.15.0)
+**Latest version: 0.16.0 (beta)** — [release notes](../../releases/tag/v0.16.0)
 
-**[⬇ Download ReColor v0.15.0 (beta) for Windows](download/ReColor_v0.15.0.zip?raw=1)** — unzip it and run `ReColor.exe`.
+**[⬇ Download ReColor v0.16.0 (beta) for Windows](download/ReColor_v0.16.0.zip?raw=1)** — unzip it and run `ReColor.exe`.
 
-[![VirusTotal: 0/67 detections](https://img.shields.io/badge/VirusTotal-0%2F67%20detections-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/aaa4dd328de444f2b01010ffae7ae7e2141acab1ced58622130916c0e3f5c1c7/detection) — antivirus scan of `ReColor_v0.15.0.zip` (2 December 2026, SHA-256 `aaa4dd32…e3f5c1c7`).
+VirusTotal scan of `ReColor_v0.16.0.zip`: in progress.
 
 The release is also on the [Releases](../../releases) page, and the Windows, macOS and Linux files are in the [`download/`](download/) folder (only the latest version is kept).
 
@@ -58,8 +58,8 @@ The macOS version has the same features as Windows. Download it from the [`downl
 
 | File | For |
 |---|---|
-| [`ReColor_v0.15.0_macOS_AppleSilicon.zip`](download/ReColor_v0.15.0_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
-| [`ReColor_v0.15.0_macOS_Intel.zip`](download/ReColor_v0.15.0_macOS_Intel.zip?raw=1) | Mac with Intel processor |
+| [`ReColor_v0.16.0_macOS_AppleSilicon.zip`](download/ReColor_v0.16.0_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
+| [`ReColor_v0.16.0_macOS_Intel.zip`](download/ReColor_v0.16.0_macOS_Intel.zip?raw=1) | Mac with Intel processor |
 
 - **macOS 12 Monterey or newer.** Nothing else to install: .NET is included.
 - Unzip, drag `ReColor.app` into **Applications**.
@@ -76,7 +76,7 @@ The Linux version has the same features as macOS. Download it from the [`downloa
 
 | File | For |
 |---|---|
-| [`ReColor_v0.15.0_Linux_x64.tar.gz`](download/ReColor_v0.15.0_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
+| [`ReColor_v0.16.0_Linux_x64.tar.gz`](download/ReColor_v0.16.0_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
 
 - Nothing else to install: .NET is included. Needs a desktop session (X11, or Wayland with XWayland).
 - Unpack the archive, then:
