@@ -40,11 +40,11 @@ At first start, the disclaimer must be read and accepted:
 
 ## Download
 
-**Latest version: 0.17.0 (beta)** — [release notes](../../releases/tag/v0.17.0)
+**Latest version: 0.18.0 (beta)** — [release notes](../../releases/tag/v0.18.0)
 
-**[⬇ Download ReColor v0.17.0 (beta) for Windows](download/ReColor_v0.17.0.zip?raw=1)** — unzip it and run `ReColor.exe`.
+**[⬇ Download ReColor v0.18.0 (beta) for Windows](download/ReColor_v0.18.0.zip?raw=1)** — unzip it and run `ReColor.exe`.
 
-[![VirusTotal: 0/67 detections](https://img.shields.io/badge/VirusTotal-0%2F67%20detections-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/8cd844193e8fb4a1d44b92f59dac5aecbcb61584a63ee52401e1959d7a7a6284/detection) — antivirus scan of `ReColor_v0.17.0.zip` (3 December 2026, SHA-256 `8cd84419…7a7a6284`).
+VirusTotal scan of `ReColor_v0.18.0.zip`: in progress.
 
 The release is also on the [Releases](../../releases) page, and the Windows, macOS and Linux files are in the [`download/`](download/) folder (only the latest version is kept).
 
@@ -58,8 +58,8 @@ The macOS version has the same features as Windows. Download it from the [`downl
 
 | File | For |
 |---|---|
-| [`ReColor_v0.17.0_macOS_AppleSilicon.zip`](download/ReColor_v0.17.0_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
-| [`ReColor_v0.17.0_macOS_Intel.zip`](download/ReColor_v0.17.0_macOS_Intel.zip?raw=1) | Mac with Intel processor |
+| [`ReColor_v0.18.0_macOS_AppleSilicon.zip`](download/ReColor_v0.18.0_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
+| [`ReColor_v0.18.0_macOS_Intel.zip`](download/ReColor_v0.18.0_macOS_Intel.zip?raw=1) | Mac with Intel processor |
 
 - **macOS 12 Monterey or newer.** Nothing else to install: .NET is included.
 - Unzip, drag `ReColor.app` into **Applications**.
@@ -76,7 +76,7 @@ The Linux version has the same features as macOS. Download it from the [`downloa
 
 | File | For |
 |---|---|
-| [`ReColor_v0.17.0_Linux_x64.tar.gz`](download/ReColor_v0.17.0_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
+| [`ReColor_v0.18.0_Linux_x64.tar.gz`](download/ReColor_v0.18.0_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
 
 - Nothing else to install: .NET is included. Needs a desktop session (X11, or Wayland with XWayland).
 - Unpack the archive, then:
@@ -113,6 +113,7 @@ At first start, read the disclaimer and accept it (it can be read again later fr
 5. **Export recoloured 3MF…**: the suggested file name contains the printer name (e.g. `robot_H3C.3mf`). The original is never modified.
    - *Paint 2 mm deep* (next to the button, **on by default**): the painted colours go only 2 mm into the model and the inside prints with the object's own filament (Bambu Studio's “Maximum width of a segmented region”, which its settings do not show). Left at Bambu Studio's default, every painted spot is carried through the whole model. The outside is unchanged. The time saved depends on the model and the Bambu Studio version: 7 % on our textured test model with Bambu Studio 2.9.2. A value already set in the project is kept.
    - *Purge into infill* (next to the button, off by default): turns on Bambu Studio's “Flush into objects' infill” in the exported project, so that purging after a filament change goes into the infill when possible: a smaller prime tower and a faster print. It needs the prime tower, and the purged colours can show through translucent walls.
+   - **Best settings…** (next to Export) tries, on the open model and the selected printer, every combination of the settings that change the colours and the print time: Smooth paint and Texture noise filter for a converted model (the slow steps of the conversion are done once), colour mixing, Fewer colour changes. For each it measures how faithful the printed colours are (average ΔE between the model's own colours and the printed colours over the whole surface) and estimates what the colours cost in time (filament changes, and pieces of wall printed one by one). Three proposals are marked: **Most faithful**, **Balanced** (at most 1.5 ΔE farther, quickest), **Fastest** (at most 3 ΔE farther, quickest); *Apply selected* sets them. **Check with Bambu Studio** has your Bambu Studio slice the three proposals from the command line (it is found in its usual folder, or asked once) and shows the print time Bambu Studio itself estimates. On an AI-generated textured model (H3C): most faithful ΔE 8.8, 17 h 42; balanced ΔE 10.2, about 8 h 50; fastest ΔE 11.8, 7 h 05. Bambu Studio's command line refuses a project whose print preset does not belong to its printer (the window shows its message).
    - When a model would need far fewer colour changes printed on its side (at least a quarter fewer, and at least 30), a tip under the settings says so and which way to rotate it in Bambu Studio. Only you can judge whether its shape, supports and look allow it.
 
 Mouse in the preview: left drag = orbit, right drag = pan, wheel = zoom, double-click = reset view.
