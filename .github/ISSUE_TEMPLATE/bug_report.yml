@@ -1,0 +1,38 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: ReColor version
+      description: Shown at the bottom right of the window (e.g. v0.18.1).
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [Windows, macOS Apple Silicon, macOS Intel, Linux]
+    validations:
+      required: true
+  - type: input
+    id: printer
+    attributes:
+      label: Printer and Bambu Studio version
+      placeholder: e.g. H3C, Bambu Studio 2.9.2
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Steps to reproduce, what you expected, what you got. Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: model
+    attributes:
+      label: Model
+      description: File type (3MF, GLB, OBJ, PLY) and, if you can share it, a link to the model. Do not post models you are not allowed to share.
+  - type: markdown
+    attributes:
+      value: Never paste your printer's access code or anything from BambuStudio.conf.

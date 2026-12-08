@@ -44,7 +44,7 @@ At first start, the disclaimer must be read and accepted:
 
 ## Download
 
-**Latest version: 0.18.1 (beta)** — [release notes](../../releases/tag/v0.18.1)
+**Latest version: 0.18.1 (beta)** — [release notes](../../releases/tag/v0.18.1) · [all changes](CHANGELOG.md)
 
 **[⬇ Download ReColor v0.18.1 (beta) for Windows](download/ReColor_v0.18.1.zip?raw=1)** — unzip it and run `ReColor.exe`.
 
